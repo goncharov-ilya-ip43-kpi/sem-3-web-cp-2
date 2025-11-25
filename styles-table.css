@@ -1,0 +1,183 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body * {
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: orange;
+}
+
+ul {
+    list-style-position: inside;
+}
+
+.page {
+    width: 100%;
+    height: 100vh;
+    border-collapse: collapse;
+}
+
+.header-general {
+    height: 15vh;
+    background: blue;
+}
+
+.header-inner {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+
+.header__nav {
+    width: 60%;
+    background: green;
+    vertical-align: middle;
+}
+
+.header__nav ul {
+    display: table;
+    width: 100%;
+    height: 100%;
+    table-layout: fixed;
+}
+
+.header__nav li {
+    display: table-cell;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 20px;
+}
+
+.header__info {
+    width: 25%;
+    background: cadetblue;
+    text-align: right;
+    vertical-align: middle;
+    padding-right: 2%;
+}
+
+
+.content {
+    height: 70vh;
+}
+
+.content-inner {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+
+.content__leftbar {
+    width: 15%;
+    background: yellow;
+    padding: 5px;
+    vertical-align: top;
+}
+
+.content__topbar {
+    height: 10%;
+    background: green;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.content__rightbar {
+    width: 15%;
+    background: yellow;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.profile__icon {
+    width: 5.5vw;
+    height: 5.5vw;
+    border-radius: 50%;
+    background: blueviolet;
+    display: inline-block;
+}
+
+.profile__name {
+    margin-top: 10px;
+}
+
+.content__main {
+    vertical-align: top;
+    padding: 7px 0;
+}
+
+.main__article {
+    width: 88%;
+    margin: 0 auto;
+    background: lightblue;
+}
+
+.main__article p {
+    font-size: 22px;
+    text-indent: 40px;
+}
+
+.content__bottombar {
+    height: 15%;
+    background: green;
+    vertical-align: middle;
+}
+
+.bottombar-inner {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+
+.content__bottombar--advertising {
+    width: 25%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.advertising__picture {
+    width: 5.5vw;
+    height: 2vw;
+    border-radius: 10%;
+    background: blueviolet;
+    margin: 0 auto;
+}
+
+.advertising__info {
+    margin-top: 5px;
+}
+
+.footer-general {
+    height: 15vh;
+    background: blue;
+}
+
+.footer-inner {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+
+.footer__legal {
+    width: 52%;
+    background: violet;
+    vertical-align: middle;
+    padding-left: 2%;
+}
+
+.footer__info {
+    width: 28%;
+    background: darkgoldenrod;
+    text-align: right;
+    vertical-align: middle;
+    padding-right: 2%;
+}

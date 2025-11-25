@@ -6,9 +6,18 @@ const changeHtml = async function(htmlPath) {
     document.close();
 }
 
-const question = confirm("Would you like to see grid version of the site (OK) or flexbox (Cancel)?");
-if (question) {
-    await changeHtml("index-grid.html");
-} else {
-    await changeHtml("index-flex.html");
+const question = prompt("Would you like to see grid version of the site (1), flexbox (2) or table (3)?");
+switch (question) {
+    case "1":
+        await changeHtml("index-grid.html");
+        break;
+    case "2":
+        await changeHtml("index-flex.html");
+        break;
+    case "3":
+        await changeHtml("index-table.html");
+        break;
+    default:
+        alert("This variant is not right. Reload page to choose new one!");
+        break;
 }
